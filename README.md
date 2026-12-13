@@ -14,7 +14,7 @@
 
 **Explore economic data, understand what changed, analyze the drivers, and forecast what may come next.**
 
-[Live Platform](https://eco-nigeria-gules.vercel.app/) · [API Docs](docs/) · [Documentation](docs/) · [GitHub](https://github.com/israeleromon-lab/EcoNigeria)
+[Live Platform](https://eco-nigeria.vercel.app/) · [API Docs](docs/) · [Documentation](docs/) · [GitHub](https://github.com/israeleromon-lab/EcoNigeria)
 
 </div>
 

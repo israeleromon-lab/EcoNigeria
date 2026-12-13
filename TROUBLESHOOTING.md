@@ -66,7 +66,7 @@ npm install package-name --legacy-peer-deps
 ```python
 origins = [
     "http://localhost:3000",
-    "https://eco-nigeria-gules.vercel.app",
+    "https://eco-nigeria.vercel.app",
     "https://your-custom-domain.com"
 ]
 ```

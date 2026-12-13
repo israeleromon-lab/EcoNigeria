@@ -5,7 +5,7 @@
 
 EconoNigeria 2.0 is evolving from a visualization dashboard into an **Open Economic Intelligence Infrastructure** for Nigeria (and eventually Africa).
 
-Below is our 6-phase master plan reflecting the verified state of the live platform (`eco-nigeria-gules.vercel.app`) and public REST API (`/v1`). We welcome community contributions across all phases!
+Below is our 6-phase master plan reflecting the verified state of the live platform (`eco-nigeria.vercel.app`) and public REST API (`/v1`). We welcome community contributions across all phases!
 
 ## PHASE A — REPOSITIONING (Complete)
 Goal: Establish the open-source foundation, governance, and architecture.
