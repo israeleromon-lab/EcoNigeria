@@ -37,7 +37,7 @@ jobs:
 
       - name: Build Next.js Application
         env:
-          NEXT_PUBLIC_API_URL: https://eco-nigeria.onrender.com
+          NEXT_PUBLIC_API_URL: https://econonigeria-apt.onrender.com
         run: npm run build
 
   backend-ci:
