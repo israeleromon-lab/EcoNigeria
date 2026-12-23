@@ -140,7 +140,7 @@ export function ClientLayout({ children }: { children: React.ReactNode }) {
         </div>
       </main>
 
-      {/* Footer with CodeHype Badge */}
+      {/* Footer */}
       <Footer />
 
       {/* Institutional Cookie & Storage Consent Banner */}

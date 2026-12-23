@@ -77,33 +77,6 @@ export function Footer() {
             </a>
           </div>
 
-          <div className="flex items-center">
-            <a
-              href="https://www.codehype.ai/product/econonigeria?utm_source=codehype_badge"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="transition-opacity hover:opacity-80"
-              aria-label="Featured on CodeHype"
-            >
-              <img
-                src="https://www.codehype.ai/badges/econonigeria.svg?variant=find-us&v=20"
-                alt="Featured on CodeHype"
-                width="90"
-                height="33"
-                loading="lazy"
-                decoding="async"
-                style={{
-                  display: "inline-block",
-                  border: 0,
-                  width: "100%",
-                  maxWidth: "90px",
-                  height: "auto",
-                  maxHeight: "33px",
-                  opacity: 0.9,
-                }}
-              />
-            </a>
-          </div>
         </div>
       </div>
     </footer>
